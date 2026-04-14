@@ -1,0 +1,17 @@
+{
+  "name": "twitch-chatbot",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-notifier": "^10.0.1",
+    "tmi.js": "^1.8.5"
+  }
+}
